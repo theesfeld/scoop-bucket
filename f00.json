@@ -1,12 +1,12 @@
 {
-  "version": "0.12.0",
+  "version": "0.15.0-beta.1",
   "description": "Modern, friendly directory lister (ls rewrite in Rust)",
   "homepage": "https://f00.sh",
   "license": "MIT OR Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/theesfeld/f00/releases/download/v0.12.0/f00-x86_64-pc-windows-msvc.zip",
-      "hash": "a52bf0d7d1a5195134dafbd299ab7ba55b9c1a056178f086651de96a34f8edd6",
+      "url": "https://github.com/theesfeld/f00/releases/download/v0.15.0-beta.1/f00-x86_64-pc-windows-msvc.zip",
+      "hash": "dc1c7bb6afa960390d2880be30194a17d95b7cd24a005f099b45301d332630b7",
       "extract_dir": "f00-x86_64-pc-windows-msvc"
     }
   },
