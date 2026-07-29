@@ -5,24 +5,24 @@
   "license": "MIT OR Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/theesfeld/f00tils/releases/download/v0.15.0-beta.1/f00-x86_64-pc-windows-msvc.zip",
+      "url": "https://github.com/f00-sh/f00tils/releases/download/v0.15.0-beta.1/f00-x86_64-pc-windows-msvc.zip",
       "hash": "dc1c7bb6afa960390d2880be30194a17d95b7cd24a005f099b45301d332630b7",
       "extract_dir": "f00-x86_64-pc-windows-msvc"
     }
   },
   "bin": "f00.exe",
   "checkver": {
-    "github": "https://github.com/theesfeld/f00"
+    "github": "https://github.com/f00-sh/f00"
   },
   "autoupdate": {
     "architecture": {
       "64bit": {
-        "url": "https://github.com/theesfeld/f00tils/releases/download/v$version/f00-x86_64-pc-windows-msvc.zip",
+        "url": "https://github.com/f00-sh/f00tils/releases/download/v$version/f00-x86_64-pc-windows-msvc.zip",
         "extract_dir": "f00-x86_64-pc-windows-msvc"
       }
     },
     "hash": {
-      "url": "https://github.com/theesfeld/f00tils/releases/download/v$version/SHA256SUMS"
+      "url": "https://github.com/f00-sh/f00tils/releases/download/v$version/SHA256SUMS"
     }
   }
 }
